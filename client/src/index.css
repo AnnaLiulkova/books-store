@@ -24,6 +24,23 @@ html, body {
   display: none;
 }
 
+.orders-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+.orders-content {
+    flex: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px; 
+  margin: 0 auto;   
+  padding: 0 24px;   
+  box-sizing: border-box;
+}
 
 @layer components {
   .btn-white  { 

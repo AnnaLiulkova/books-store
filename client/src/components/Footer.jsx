@@ -29,7 +29,7 @@ const Footer = () => {
             <Link to={"/"} className="bold-22 xl:bold-28 flex items-end gap-1">
               <img src={"/assets/logo.png"} alt="" className="h-9" />
               <div className="relative top-1.5">
-                BookS<span className="text-secondary">a.</span>
+                BookS<span className="text-secondary">Shop.</span> 
               </div>
             </Link>
           </div>
